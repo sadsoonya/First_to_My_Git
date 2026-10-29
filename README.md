@@ -5,3 +5,4 @@
 **Установка и базовая настройка:**
 1. **Установка GIT**
 * В Windows: скачать с [официального сайта](https://git-scm.com/install/)
+* При выборе типа приложения необходимо выбрать: **Use Vim (the ubiquitous text editor) as Git's default editor** и везде просто **Next**.
